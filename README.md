@@ -21,14 +21,14 @@
 
 ## Screenshots
 
-| Main Countdown | Paused State | Edit Time |
-| :---: | :---: | :---: |
-| <img src="images/main-countdown.png" alt="Main countdown screen" width="270" /> | <img src="images/paused-countdown.png" alt="Paused countdown with start and sound toggle" width="270" /> | <img src="images/time-editor.png" alt="Set countdown time dialog" width="270" /> |
+| Main Countdown | Edit Time |
+| :---: | :---: |
+| <img src="images/main-countdown.png" alt="Main countdown screen" width="50%" /> | <img src="images/time-editor.png" alt="Set countdown time dialog" width="50%" /> |
 | Active timer counting down toward hibernation. | Paused timer with start button and sound enabled. | Custom minute and second timer editor dialog. |
 
 | Hibernating State | About |
 | :---: | :---: |
-| <img src="images/hibernating-state.png" alt="Hibernating indicator before app closes" width="270" /> | <img src="images/about-dialog.png" alt="About Hibernate Countdown dialog" width="270" /> |
+| <img src="images/hibernating-state.png" alt="Hibernating indicator before app closes" width="50%" /> | <img src="images/about-dialog.png" alt="About Hibernate Countdown dialog" width="50%" /> |
 | Status badge shown briefly right before hibernation. | Application info and developer social channels. |
 
 ---
